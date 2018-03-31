@@ -1,6 +1,6 @@
 ## Python 基础教程
 
-* [Python 简介]()
+* [Python 简介](https://github.com/qweer521/pythonStudy/wiki/Python-%E7%AE%80%E4%BB%8B)
 * [Python 环境搭建]()
 * [Python 基本语法]()
 * [Python 变量与运算符]()
