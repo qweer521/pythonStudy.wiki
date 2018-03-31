@@ -12,7 +12,7 @@
 * [Python break continue pass]()
 * [Python Number]()
 * [Python 字符串(List)]()
-* [Python 元组]()
+* [Python 元组](https://github.com/qweer521/pythonStudy/wiki/Python-%E5%85%83%E7%BB%84)
 * [Python 字典(Dictionary)]()
 * [Python 日期和时间]()
 * [Python 函数]()
