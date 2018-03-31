@@ -1,27 +1,41 @@
-## Getting Started
+## Python 基础教程
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Python 简介]()
+* [Python 环境搭建]()
+* [Python 基本语法]()
+* [Python 变量与运算符]()
+* [Python 条件语句]()
+* [Python 循环语句]()
+    * [循环 while]()
+    * [循环 for]()
+    * [循环 嵌套]()
+* [Python break continue pass]()
+* [Python Number]()
+* [Python 字符串(List)]()
+* [Python 元组]()
+* [Python 字典(Dictionary)]()
+* [Python 日期和时间]()
+* [Python 函数]()
+    * [内置函数]()
+* [Python 模块]()
+* [Python 文件I/O]()
+* [Python File方法]()
+* [Python 异常处理]()
+* [Python OS文件/目录方法]()
 
-## Migration Guide
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+## Python 进阶教程
 
-## Communication
+* [3.0 Migration Guide]()
+* [2.0 Migration Guide]()
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+## Python 高级教程
 
-## Information
+* [FAQ]()
+* [Ask a question]()
+* [Submit an issue]()
+* [Open a pull request]()
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+作者：jack
 
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
 著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
