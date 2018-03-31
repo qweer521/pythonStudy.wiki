@@ -1,7 +1,7 @@
 ## Python 基础教程
 
 * [Python 简介](https://github.com/qweer521/pythonStudy/wiki/Python-%E7%AE%80%E4%BB%8B)
-* [Python 环境搭建]()
+* [Python 环境搭建](https://github.com/qweer521/pythonStudy/wiki/Python-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 * [Python 基本语法]()
 * [Python 变量与运算符]()
 * [Python 条件语句]()
